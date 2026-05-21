@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ember & Oak — A luxury dining experience where seasonal ingredients meet masterful technique. Reserve your table tonight." />
+  <meta name="keywords" content="luxury restaurant, fine dining, premium food, chef's table, tasting menu" />
+  <meta name="author" content="Ember & Oak Restaurant" />
+  <meta property="og:title" content="Ember & Oak — Fine Dining" />
+  <meta property="og:description" content="Where fire meets forest. A culinary journey unlike any other." />
+  <meta property="og:type" content="website" />
+  <title>Ember &amp; Oak — Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav-wrapper" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">Ember &amp; <span>Oak</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"    class="nav-link active">Home</a></li>
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#menu"    class="nav-link">Menu</a></li>
+        <li><a href="#chefs"   class="nav-link">Chefs</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-outline nav-cta">Reserve a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#home"    class="mobile-link">Home</a></li>
+        <li><a href="#about"   class="mobile-link">About</a></li>
+        <li><a href="#menu"    class="mobile-link">Menu</a></li>
+        <li><a href="#chefs"   class="mobile-link">Chefs</a></li>
+        <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-gold">Reserve a Table</a>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow fade-up">Est. 2014 · London</p>
+      <h1 class="hero-title fade-up">Where Fire<br /><em>Meets Forest</em></h1>
+      <p class="hero-subtitle fade-up">A seasonal tasting journey rooted in the finest British produce,<br class="br-desktop" /> elevated by open-flame technique and quiet artistry.</p>
+      <div class="hero-actions fade-up">
+        <a href="#menu"    class="btn btn-gold">Explore Menu</a>
+        <a href="#contact" class="btn btn-outline-light">Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container grid-2">
+      <div class="about-images reveal">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Restaurant interior" loading="lazy" />
+        </div>
+        <div class="about-img-secondary">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&q=80" alt="Plated dish" loading="lazy" />
+        </div>
+        <div class="about-badge">
+          <span class="badge-number">10</span>
+          <span class="badge-text">Years of<br/>Excellence</span>
+        </div>
+      </div>
+      <div class="about-copy reveal">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">A Kitchen Built on<br /><em>Conviction</em></h2>
+        <p class="body-text">Founded in the heart of London, Ember &amp; Oak was born from a singular obsession: to honour the raw, elemental power of fire. Every dish tells the story of a season, a farmer, a forest.</p>
+        <p class="body-text">We source exclusively from within 100 miles — foragers, small-holding farmers, and heritage breed specialists who share our belief that extraordinary food begins long before it reaches the kitchen.</p>
+        <ul class="about-pillars">
+          <li><span class="pillar-icon">🔥</span> Open-Flame Cooking</li>
+          <li><span class="pillar-icon">🌿</span> 100-Mile Sourcing</li>
+          <li><span class="pillar-icon">⭐</span> Two Michelin Stars</li>
+          <li><span class="pillar-icon">🍷</span> 400-Label Wine Cellar</li>
+        </ul>
+        <a href="#menu" class="btn btn-gold">Discover Our Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Culinary Craft</p>
+        <h2 class="section-title">Seasonal <em>Menu</em></h2>
+        <p class="section-desc">Each plate is a conversation between fire, earth, and time.</p>
+      </div>
+      <div class="menu-tabs reveal">
+        <button class="tab-btn active" data-tab="starters">Starters</button>
+        <button class="tab-btn" data-tab="mains">Mains</button>
+        <button class="tab-btn" data-tab="desserts">Desserts</button>
+        <button class="tab-btn" data-tab="drinks">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <div class="menu-card reveal" data-category="starters">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=80" alt="Smoked salmon tartare" loading="lazy" /><span class="menu-badge">Chef's Pick</span></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Smoked Salmon Tartare</h3><span class="price">£18</span></div><p>Loch Duart salmon, cucumber, dill crème fraîche, oscietra caviar, rye tuile</p></div>
+        </div>
+        <div class="menu-card reveal" data-category="starters">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500&q=80" alt="Charred leek" loading="lazy" /></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Charred Leek &amp; Truffle</h3><span class="price">£16</span></div><p>Heritage leeks, black truffle vinaigrette, toasted hazelnut, aged Comté foam</p></div>
+        </div>
+        <div class="menu-card reveal" data-category="starters">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500&q=80" alt="Burrata" loading="lazy" /><span class="menu-badge">Seasonal</span></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Burrata &amp; Heritage Tomato</h3><span class="price">£14</span></div><p>Heirloom tomatoes, hand-pulled burrata, basil oil, aged balsamic, sourdough crisp</p></div>
+        </div>
+        <div class="menu-card reveal hidden" data-category="mains">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80" alt="Beef fillet" loading="lazy" /><span class="menu-badge">Signature</span></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>45-Day Dry-Aged Fillet</h3><span class="price">£52</span></div><p>Dexter beef, bone marrow butter, celeriac purée, roasted garlic jus, watercress</p></div>
+        </div>
+        <div class="menu-card reveal hidden" data-category="mains">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&q=80" alt="Turbot" loading="lazy" /></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Whole Roasted Turbot</h3><span class="price">£46</span></div><p>Day-boat turbot, brown butter, sea purslane, samphire, Meyer lemon beurre blanc</p></div>
+        </div>
+        <div class="menu-card reveal hidden" data-category="mains">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80" alt="Chicken" loading="lazy" /></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Label Rouge Chicken</h3><span class="price">£38</span></div><p>Free-range breast and confit leg, morel cream, spring peas, tarragon gnocchi</p></div>
+        </div>
+        <div class="menu-card reveal hidden" data-category="desserts">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=80" alt="Fondant" loading="lazy" /><span class="menu-badge">Must Try</span></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Valrhona Fondant</h3><span class="price">£14</span></div><p>70% dark chocolate, salted caramel core, vanilla bean ice cream, praline dust</p></div>
+        </div>
+        <div class="menu-card reveal hidden" data-category="desserts">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&q=80" alt="Lemon tart" loading="lazy" /></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Amalfi Lemon Tart</h3><span class="price">£12</span></div><p>Silky lemon curd, Italian meringue, candied zest, crème fraîche sorbet</p></div>
+        </div>
+        <div class="menu-card reveal hidden" data-category="desserts">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&q=80" alt="Pavlova" loading="lazy" /></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Summer Pavlova</h3><span class="price">£13</span></div><p>Crisp meringue, Chantilly cream, British summer berries, elderflower gel</p></div>
+        </div>
+        <div class="menu-card reveal hidden" data-category="drinks">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=500&q=80" alt="Wine" loading="lazy" /></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Sommelier's Wine Flight</h3><span class="price">£65</span></div><p>Six curated pours paired to your tasting menu by our head sommelier</p></div>
+        </div>
+        <div class="menu-card reveal hidden" data-category="drinks">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=500&q=80" alt="Negroni" loading="lazy" /><span class="menu-badge">Signature</span></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Ember Smoked Negroni</h3><span class="price">£18</span></div><p>Campari, Carpano Antica, oak-smoked gin, served on a single large ice sphere</p></div>
+        </div>
+        <div class="menu-card reveal hidden" data-category="drinks">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500&q=80" alt="Mocktail" loading="lazy" /></div>
+          <div class="menu-card-body"><div class="menu-card-header"><h3>Forest Floor Mocktail</h3><span class="price">£12</span></div><p>Foraged mushroom cordial, birch water, spruce tips, tonic, ice &amp; herb garnish</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chefs section" id="chefs">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">The Team</p>
+        <h2 class="section-title">Masters of <em>Their Craft</em></h2>
+      </div>
+      <div class="chefs-grid">
+        <div class="chef-card reveal">
+          <div class="chef-img"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500&q=80" alt="Marcus Frey" loading="lazy" /><div class="chef-overlay"><p>"Every plate is a conversation with nature. I listen."</p></div></div>
+          <div class="chef-info"><h3>Marcus Frey</h3><span>Executive Chef &amp; Founder</span><div class="chef-socials"><a href="#">IG</a><a href="#">TW</a></div></div>
+        </div>
+        <div class="chef-card reveal">
+          <div class="chef-img"><img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=500&q=80" alt="Elise Moreau" loading="lazy" /><div class="chef-overlay"><p>"Precision is love. Every gram, every second matters."</p></div></div>
+          <div class="chef-info"><h3>Elise Moreau</h3><span>Head Pastry Chef</span><div class="chef-socials"><a href="#">IG</a><a href="#">TW</a></div></div>
+        </div>
+        <div class="chef-card reveal">
+          <div class="chef-img"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500&q=80" alt="Theo Park" loading="lazy" /><div class="chef-overlay"><p>"Wine is the bridge between the kitchen and the soul."</p></div></div>
+          <div class="chef-info"><h3>Theo Park</h3><span>Head Sommelier</span><div class="chef-socials"><a href="#">IG</a><a href="#">TW</a></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Guest Voices</p>
+        <h2 class="section-title">What Our Guests <em>Say</em></h2>
+      </div>
+      <div class="testimonials-slider reveal">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <blockquote>"The tasting menu at Ember &amp; Oak is the finest meal I have had in a decade of serious dining. Marcus Frey has created something genuinely irreplaceable — emotional, beautiful, flawless."</blockquote>
+            <div class="testimonial-author"><img src="https://i.pravatar.cc/60?img=12" alt="Isabella R." /><div><strong>Isabella R.</strong><span>Food Critic, The Guardian</span></div></div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <blockquote>"From the first amuse-bouche to the final petit four, every moment felt curated with extraordinary care. The smoked Negroni alone is worth the journey to London."</blockquote>
+            <div class="testimonial-author"><img src="https://i.pravatar.cc/60?img=32" alt="James K." /><div><strong>James K.</strong><span>Regular Guest, New York</span></div></div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <blockquote>"We celebrated our anniversary here and will forever remember it. The team made us feel like the only people in the room. Impeccable service, breathtaking food."</blockquote>
+            <div class="testimonial-author"><img src="https://i.pravatar.cc/60?img=47" alt="Sophie & Tom W." /><div><strong>Sophie &amp; Tom W.</strong><span>Anniversary Guests</span></div></div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Ranked among my top three restaurants globally. The turbot with samphire is a masterclass in restraint and technique. Absolutely unmissable."</blockquote>
+            <div class="testimonial-author"><img src="https://i.pravatar.cc/60?img=68" alt="Kenji A." /><div><strong>Kenji A.</strong><span>Culinary Director, Tokyo</span></div></div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Previous">&#8592;</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Next">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">A Visual Journey</p>
+        <h2 class="section-title">Inside <em>Ember &amp; Oak</em></h2>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" style="--delay:0s"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Dining Room" loading="lazy" /><div class="gallery-hover"><span>Dining Room</span></div></div>
+      <div class="gallery-item reveal" style="--delay:0.1s"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=700&q=80" alt="Signature dish" loading="lazy" /><div class="gallery-hover"><span>Signature Plate</span></div></div>
+      <div class="gallery-item reveal" style="--delay:0.2s"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=700&q=80" alt="Open kitchen" loading="lazy" /><div class="gallery-hover"><span>Open Kitchen</span></div></div>
+      <div class="gallery-item reveal" style="--delay:0.3s"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=700&q=80" alt="Wine cellar" loading="lazy" /><div class="gallery-hover"><span>Wine Cellar</span></div></div>
+      <div class="gallery-item reveal" style="--delay:0.15s"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700&q=80" alt="Beef fillet" loading="lazy" /><div class="gallery-hover"><span>Dry-Aged Fillet</span></div></div>
+      <div class="gallery-item reveal" style="--delay:0.25s"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=700&q=80" alt="Desserts" loading="lazy" /><div class="gallery-hover"><span>Pastry &amp; Sweets</span></div></div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container grid-2-contact">
+      <div class="contact-info reveal">
+        <p class="section-eyebrow">Find Us</p>
+        <h2 class="section-title">Visit <em>Ember &amp; Oak</em></h2>
+        <ul class="contact-details">
+          <li><span class="contact-icon">📍</span><div><strong>Address</strong><p>12 Ember Lane, Mayfair<br />London, W1K 3JF</p></div></li>
+          <li><span class="contact-icon">📞</span><div><strong>Reservations</strong><p><a href="tel:+442071234567">+44 (0)20 7123 4567</a></p></div></li>
+          <li><span class="contact-icon">✉️</span><div><strong>Email</strong><p><a href="mailto:hello@emberandoak.com">hello@emberandoak.com</a></p></div></li>
+          <li><span class="contact-icon">🕐</span><div><strong>Hours</strong><p>Tue–Sat: 18:00–23:00<br />Sunday Lunch: 12:00–15:00</p></div></li>
+        </ul>
+        <div class="map-embed">
+          <iframe title="Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.0975882753!2d-0.14921248422992!3d51.50980787963538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876050a8b9154d9%3A0xf819dfa61f5c2e8e!2sMayfair%2C%20London!5e0!3m2!1sen!2suk!4v1700000000000" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal">
+        <h3>Reserve Your Table</h3>
+        <p class="form-subtitle">We recommend booking at least 7 days in advance. For parties of 8+, please email us.</p>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group"><label for="firstName">First Name</label><input type="text" id="firstName" name="firstName" placeholder="Marcus" required /></div>
+            <div class="form-group"><label for="lastName">Last Name</label><input type="text" id="lastName" name="lastName" placeholder="Frey" required /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="hello@you.com" required /></div>
+            <div class="form-group"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" placeholder="+44 7000 000000" /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label for="date">Date</label><input type="date" id="date" name="date" required /></div>
+            <div class="form-group"><label for="time">Time</label><select id="time" name="time" required><option value="" disabled selected>Select time</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select></div>
+          </div>
+          <div class="form-group"><label for="guests">Number of Guests</label><select id="guests" name="guests" required><option value="" disabled selected>Select guests</option><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option><option>6 Guests</option><option>7 Guests</option></select></div>
+          <div class="form-group"><label for="notes">Special Requests</label><textarea id="notes" name="notes" rows="3" placeholder="Dietary requirements, celebrations, allergies…"></textarea></div>
+          <button type="submit" class="btn btn-gold btn-full">Request Reservation</button>
+          <p class="form-note">We'll confirm your booking within 24 hours.</p>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <span>✓</span>
+          <h4>Reservation Received!</h4>
+          <p>Thank you. We'll confirm your table within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">Ember &amp; <span>Oak</span></a>
+          <p>A seasonal fire-kitchen in the heart of Mayfair. Two Michelin Stars. Unapologetically British.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="TripAdvisor"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 16a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm0-5.5a1.5 1.5 0 110-3 1.5 1.5 0 010 3zM8.5 9a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm7 0a1.5 1.5 0 110-3 1.5 1.5 0 010 3z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#chefs">Our Team</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <ul>
+            <li>Monday <span>Closed</span></li>
+            <li>Tue – Sat <span>18:00 – 23:00</span></li>
+            <li>Sunday <span>12:00 – 15:00</span></li>
+          </ul>
+          <a href="tel:+442071234567" class="footer-phone">+44 (0)20 7123 4567</a>
+        </div>
+        <div class="footer-col">
+          <h4>Recognition</h4>
+          <ul class="footer-awards">
+            <li>⭐⭐ Michelin Stars — 2019, 2022</li>
+            <li>🏆 AA Four Rosettes — 2023</li>
+            <li>🌿 Sustainable Restaurant of the Year — 2024</li>
+            <li>📰 Sunday Times Top 100 — 2025</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Ember &amp; Oak. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
